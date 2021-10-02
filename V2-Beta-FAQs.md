@@ -6,3 +6,17 @@ Regarding MP (Magic Power), it works as a limited special attack (no DND cost) r
 ## 2. What does it mean by relic cooldown period and deprecation rate?
 
 Relic cooldown period is the time necessary for the relic to replenish 01 energy. At every energy replenishment, the cooldown period extends a bit based on the relic depreciation rate, until it reaches a maximum cooldown cap (currently around 4-7 days for the bought relics)
+
+## 3. What are the rewards in the Ancient Dungeon?
+
+There are two types of rewards in the Ancient Dungeon
+1. Basic reward - It will be directly proportional to the score that you have obtained and the total number of people joined. For example, a score of 20,000 will have a double reward than a 10,000 score.   
+2. Additional reward: 
+* Top 1~10 participants have a certain percentage of the whole DND pool as additional rewards. 
+* The round creator (who spent more gases for opening the round) will be rewarded with additional reward
+* Luckydraw: each round there would be a lucky draw for a lucky participant to get additional reward
+
+## How many rounds per day and when will players receive their rewards?
+
+Each round has a duration of 12 hours. After the end of each round, reward will be distributed and users can open a new round
+
