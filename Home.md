@@ -1,1 +1,1 @@
-Welcome to the dungeon_swap_faqs wiki!
+Welcome to DungeonSwap FAQs (Frequently Asked Questions)
