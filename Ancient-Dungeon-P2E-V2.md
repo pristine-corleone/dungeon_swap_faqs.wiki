@@ -2,6 +2,7 @@ This page contains frequently asked questions about The Ancient Dungeon (V2 Play
 
 The Ancient Dungeon: https://dungeonswap.io/AncientDungeon (currently in beta phase)
 
+***
 ## 1. How the P2E (Play-To-Earn) rewards are funded?
 
 
