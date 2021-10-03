@@ -2,8 +2,7 @@
 
 ## 2. How is the total reward pool calculated for each round on ancient dungeon?
 
-## 3. How will the DND paid for purchasing Relic be used? Will they be sold in market? And how about LP paid?
-
+## 3. What happens to the DND-BUSD LP and DND Ttokens used to purchase a relic? Where do the proceeds go?
 
 ## 4. What happens when used relics are transferred from one wallet to another?
 
