@@ -1,1 +1,1 @@
-## 1.
+## 1. What happens to the DND-BUSD LP and DND tokens used to purchase a relic? Where do the proceeds go?
